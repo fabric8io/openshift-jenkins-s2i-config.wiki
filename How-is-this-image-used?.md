@@ -32,8 +32,7 @@
   lot more there. Looks like the yaml artifacts from the fabric8 maven plugin is
   tracked as well. Not sure.
 
-- Same drill all over again. The [CI Job]
-  (https://github.com/fabric8-services/fabric8-tenant-jenkins/blob/master/Jenkinsfile)
+- Same drill all over again. The [CI Job](https://github.com/fabric8-services/fabric8-tenant-jenkins/blob/master/Jenkinsfile)
   of fabric8-services/fabric8-tenant-jenkins kicks in.
 
 - *Not sure about all the things that happen here. This PR might get automerged
@@ -49,8 +48,7 @@
   community.
   [Code](https://github.com/fabric8-services/fabric8-tenant-jenkins/blob/master/release.groovy#L35)
 
-- Send a PR to [Update fabric8 tenant jenkins]
-  (https://github.com/fabric8-services/fabric8-tenant-jenkins/blob/master/release.groovy#L46),
+- Send a PR to [Update fabric8 tenant jenkins](https://github.com/fabric8-services/fabric8-tenant-jenkins/blob/master/release.groovy#L46),
   such that the Jenkins image gets updated for all users.
 
 - The processes after this point is handled by the service delivery team.
